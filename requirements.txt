@@ -1,0 +1,8 @@
+python-dotenv
+groq
+fastapi
+uvicorn
+pydantic
+pymupdf4llm
+aiofiles
+python-multipart

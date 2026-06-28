@@ -1,0 +1,16 @@
+services:
+  quickdoc:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: quickdoc-api
+    ports:
+      - "8000:8000"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8000
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+    volumes:
+      - .:/app
+      - ./storage:/app/storage
+    restart: unless-stopped
