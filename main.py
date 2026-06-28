@@ -39,6 +39,7 @@ async def create_upload_file(file: UploadFile = File(...)):
     text= parse_pdf(results["file_path"])
     json_data=await llm(text)
     os.remove(results["file_path"])
+    print(json_data)
     print(file.filename)
     return json_data
 if __name__=="__main__":
